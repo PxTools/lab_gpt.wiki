@@ -1,10 +1,10 @@
-### Selection expressions for fetching data
+## Selection expressions for fetching data
 
 valueCodes[variable_code]=value_expression1, value_expression2,...
 
 Value expressions are either the value code or special expressions.
 
-### ## Value expressions
+## ## Value expressions
 
 * "*" zero or many characters
 * "?"  exactly one character
@@ -14,7 +14,7 @@ Value expressions are either the value code or special expressions.
 * From (X) From value with code X and all values after
 * TO(X) From the first value to the value with code X
 
-### Table response example
+## Table response example
 ```
 {
   "tables": [
