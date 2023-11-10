@@ -1,2 +1,2 @@
 Welcome to the lab_gpt wiki!
-Links go here ...
+* https://github.com/openai/openai-cookbook/tree/main/examples
