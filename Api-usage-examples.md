@@ -112,7 +112,7 @@ Value expressions are either the value code or special expressions.
 }
 ```
 
-### Table metadata repsonse example
+## Table metadata repsonse example
 ```
 {
   "id": "TAB638",
