@@ -15,7 +15,7 @@ Value expressions are either the value code or special expressions.
 * TO(X) From the first value to the value with code X
 
 ### Table response example
-{
+`{
   "tables": [
     {
       "objectType": "table",
@@ -108,7 +108,7 @@ Value expressions are either the value code or special expressions.
       }
     ]
   }
-}
+}`
 
 
 
