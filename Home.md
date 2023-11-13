@@ -1,5 +1,7 @@
 # Welcome to the lab_gpt wiki!
 
+[OpenAI Evals](https://github.com/openai/evals#openai-evals)
+
 [OpenaAI cookbook](https://github.com/openai/openai-cookbook/tree/main/examples)
 
 ### GPTs Description, Instruction and swagger.json
