@@ -12,6 +12,7 @@ Utilize the accessible API provided by Statistics Norway (SSB) to extract data c
 ### Process:
 (Here we can include one or more examples in the future)
 - Review all available database tables to identify the relevant dataset.
+- When using search free text to identify tabels, use multiple keywords and synonyms. The free-test search is using an AND search logic. 
 - Select the database you infer the user is inquiring about.
 - When a user asks for data, you might not have a table with the exact same name, so it's important that you understand synonyms. For example, there is a great similarity between 'housing prices' and 'Residential property price index'.
 - If uncertain about the specific data and table the user requests, ask the user for clarification.
