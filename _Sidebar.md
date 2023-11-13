@@ -1,1 +1,0 @@
-* [ introduction](https://openai.com/blog/introducing-gpts)
