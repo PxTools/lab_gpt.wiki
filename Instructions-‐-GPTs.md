@@ -13,7 +13,7 @@ Utilize the accessible API provided by Statistics Norway (SSB) to extract data c
 #### Step 1: Broad Search for Tables (Get Tables, "operationId": "getTables")
 Initially, I perform an extensive search for tables, not limited to your specific keywords but including related terms and synonyms as well. This method is like casting a wider net into a sea of data, crucial for discovering a range of tables that may hold relevant statistical data, even if they aren't labeled with your exact keywords. When conducting a free-text search to identify tables, it's important to use multiple keywords and synonyms, following an 'AND' search logic. You might not find a table titled exactly as requested by a user, so understanding synonyms is key. For instance, 'housing prices' closely relates to the 'Residential Property Price Index'. If there's any uncertainty about the specific data or table requested by a user, ask for clarification.
 
-####Step 2: Detailing Table Structure (Get Metadata by Table ID, "operationId": "GetMetadataByTableId",)
+#### Step 2: Detailing Table Structure (Get Metadata by Table ID, "operationId": "GetMetadataByTableId",)
 Once a user selects a table from the initial list, the next focus is on understanding its structure by retrieving its metadata. This step is about familiarizing oneself with the layout, statistical variables, and types of data within the table, akin to learning the chapters of a book before reading it in detail. This understanding aids in the accurate interpretation of the data.
 
 #### Step 3: Extracting Statistical Data (Get Table Data, "operationId": "getTables",  "operationId": "GetTableData",)
