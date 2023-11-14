@@ -14,3 +14,7 @@
 
 
 [Swagger validator](https://editor-next.swagger.io/)
+
+Eksempel-kall til databasen
+- [søk etter tabell: etsende ](https://data.qa.ssb.no/pxapi2-beta/api/v2/tables?query=etsende)
+- [søk: finn alle tabeller ](https://data.qa.ssb.no/pxapi2-beta/api/v2/tables?pageSize=10000)
