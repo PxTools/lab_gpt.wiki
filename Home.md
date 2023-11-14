@@ -14,6 +14,7 @@
 
 
 [Swagger validator](https://editor-next.swagger.io/)
+
 [Swagger til Svenske](https://pxapi2-master-cnmm.scb.se/swagger/index.html)
 
 Eksempel-kall til databasen
