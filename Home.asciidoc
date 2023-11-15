@@ -29,12 +29,12 @@ Look at the response from :
 https://data.qa.ssb.no/pxapi2-beta/api/v2/tables/03024/metadata?lang=no
 
 For each object in the variable array:
-
-
-Construck a string on the form: valueCodes[<id property>]=<code property of first item in the value array>,<same for the second item in the value array>    and so on
-
 ```
+Construck a string on the form: valueCodes[<id property>]=<code property of first item in the value array>,<same for the second item in the value array>    and so on
+```
+
 For example:
+```
 {
             "id": "VareGrupper2",
             "label": "varegruppe",
