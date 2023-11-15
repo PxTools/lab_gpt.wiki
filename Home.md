@@ -8,6 +8,8 @@
 - [GPTs Instructions](https://github.com/PxTools/lab_gpt/wiki/Instructions-%E2%80%90-GPTs)
 - [GPTs Description](https://github.com/PxTools/lab_gpt/wiki/GPTs-%E2%80%90-Description)
 - [GPTs Swagger.json](https://github.com/PxTools/lab_gpt/blob/main/OpenApi/swagger.json)
+- [GPTs Knowledge: Vocabulary for tables ](https://github.com/PxTools/lab_gpt/blob/main/OpenApi/swagger.json)
+
 
 
 
