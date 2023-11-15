@@ -33,6 +33,7 @@ For each object in the variable array:
 
 Construck a string on the form: valueCodes[<id property>]=<code property of first item in the value array>,<same for the second item in the value array>    and so on
 
+```
 For example:
 {
             "id": "VareGrupper2",
@@ -50,7 +51,7 @@ For example:
                 }
             ]
         }
-		
+```	
 Yields:
 valueCodes[VareGrupper2]=01,02		
 
