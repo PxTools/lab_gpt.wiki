@@ -52,6 +52,8 @@ For example:
             ]
         }
 ```	
+
+`
 Yields:
 valueCodes[VareGrupper2]=01,02		
 
@@ -64,7 +66,7 @@ Decide on language and outputformat:
 Join these together:
 
 https://data.qa.ssb.no/pxapi2-beta/api/v2/tables/03024/data?lang=no&outputformat=json&valueCodes[VareGrupper2]=01,02&valueCodes[ContentsCode]=Vekt,Kilopris&valueCodes[Tid]=2023U14,2023U15,2023U16,2023U17,2023U18,2023U19
-
+`
 
 
 
