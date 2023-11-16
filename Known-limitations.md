@@ -1,4 +1,4 @@
-#API
+# API
 Limitations regarding using the current v2 api directly without creating a proxy
 
 ## Response to large
