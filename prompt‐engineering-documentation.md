@@ -1,3 +1,8 @@
+Ninja prompt:
+
+take a deep breath, and think step by step
+
+
 
 # Links on how to make good promts
 * [General prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
