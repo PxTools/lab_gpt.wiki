@@ -1,5 +1,13 @@
+Eksempel-kall til databasen
+
+- [søk etter tabell: etsende ](https://data.qa.ssb.no/pxapi2-beta/api/v2/tables?query=etsende)
+- [søk: finn alle tabeller ](https://data.qa.ssb.no/pxapi2-beta/api/v2/tables?pageSize=10000)
+
+
+
 Oppskrift:
 Starting with the fish:  https://data.qa.ssb.no/pxapi2-beta/api/v2/tables/03024
+
 
 Look at the response from :
 https://data.qa.ssb.no/pxapi2-beta/api/v2/tables/03024/metadata?lang=no
