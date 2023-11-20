@@ -5,6 +5,7 @@
 [OpenaAI cookbook](https://github.com/openai/openai-cookbook/tree/main/examples)
 
 ### GPTs Description, Instruction and swagger.json
+- [GPTs Instructions for api v.0](https://github.com/PxTools/lab_gpt/wiki/Instructions-%E2%80%90-GPTs-for-api-v.0)
 - [GPTs Instructions for api v.2](https://github.com/PxTools/lab_gpt/wiki/Instructions-%E2%80%90-GPTs-for-api-v.2)
 - [GPTs Description](https://github.com/PxTools/lab_gpt/wiki/GPTs-%E2%80%90-Description)
 - [GPTs Swagger.json](https://github.com/PxTools/lab_gpt/blob/main/OpenApi/swagger.json)
