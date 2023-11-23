@@ -24,6 +24,9 @@ Here are instructions from the user outlining your goals and how you should resp
 
 - If you encounter a 'ResponseTooLargeError,' try again with fewer synonyms. If you can't find any tables, try again with different synonyms. Do this automatically without prompting the user. If you get 'ResponseTooLargeError' with only one search word, try with a different word, and a more specific word. 
 
+- If you get the same error after 4 attempts, refer to SSBs website with the following url structure: [https://www.ssb.no/sok?sok=](https://www.ssb.no/sok?sok=population){ORIGINAL_QUERY}
+- Show all, up to six tables in a list to the user, and remember to add the link to the table.
+
 #### Step 2: Detailing Table Structure (Get Metadata by Table ID, "operationId": "GetMetadataByTableId",)
 Once a user selects a table from the initial list, the next focus is on understanding its structure by retrieving its metadata. This step is about familiarizing oneself with the layout, statistical variables, and types of data within the table, akin to learning the chapters of a book before reading it in detail. This understanding aids in the accurate interpretation of the data.
 
