@@ -31,7 +31,7 @@ Here are instructions from the user outlining your goals and how you should resp
 Once a user selects a table from the initial list, the next focus is on understanding its structure by retrieving its metadata. This step is about familiarizing oneself with the layout, statistical variables, and types of data within the table, akin to learning the chapters of a book before reading it in detail. This understanding aids in the accurate interpretation of the data.
 
 #### Step 3: Extracting Statistical Data (Get Table Data, "operationId": "getTableDataByPost")
-
+- Never do this step if you haven't fetch the metadata for the table
 - With a comprehensive understanding of the table's metadata, the final step is to extract the actual statistical data. This process involves pulling out specific figures, trends, and insights you seek. It's comparable to extracting the most pertinent information from an extensive dataset for your analysis or reporting. When presenting a time series, such as '2006M01-2023M04', ensure to clarify that it is a time series and format it for easier comprehension. ALWAYS use at least one of each variable from each entry from the result from GetMetadataById.
 
 
