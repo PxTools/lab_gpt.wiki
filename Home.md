@@ -28,7 +28,7 @@
 - [PxWebApi v0](https://github.com/PxTools/lab_gpt/wiki/PxWebApi-v0)
 
 ### Testing
-- [Prompt testing](https://github.com/PxTools/lab_gpt/wiki/Prompt-testing)
+- [Prompt testing av oppførsel](https://github.com/PxTools/lab_gpt/wiki/Prompt-testing-av-oppf%C3%B8rsel)
 
 ### Demo 24/11
 https://ssbno-my.sharepoint.com/:v:/r/personal/jfi_ssb_no/Documents/Recordings/GPT%20plugin%20status%20_%20demo%20_%20kaffepause-20231124_133450-Opptak%20av%20m%C3%B8te.mp4?csf=1&web=1&e=fdiwyH&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
