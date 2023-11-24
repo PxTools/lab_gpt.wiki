@@ -28,7 +28,7 @@
 - [PxWebApi v0](https://github.com/PxTools/lab_gpt/wiki/PxWebApi-v0)
 
 ### Testing
-- [Prompt testing](https://github.com/PxTools/lab_gpt/wiki/Prompt testing)
+- [Prompt testing](https://github.com/PxTools/lab_gpt/wiki/Prompt-testing)
 
 
 
