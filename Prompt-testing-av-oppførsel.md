@@ -1,6 +1,6 @@
 Prompts for edge testing the modell:
 
-Kan du hente data fra denne tabellen, 08799?
+### Kan du hente data fra denne tabellen, 08799?
 
 Svar: 
 
@@ -11,3 +11,4 @@ Foreløpig løsning er å få GPTen til å linke til tabellen på SSB sin egen s
 
 
 
+### Can you give me data on population?
