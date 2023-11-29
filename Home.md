@@ -17,7 +17,7 @@
 
 [Swagger validator](https://editor-next.swagger.io/)
 
-[Swagger til Svenske](https://pxapi2-master-cnmm.scb.se/swagger/index.html)
+[Swagger GUI for swedish test site, v2 api](https://pxapi2-master-cnmm.scb.se/swagger/index.html)
 
 
 ### PxWebApi v2
