@@ -1,1 +1,0 @@
-Hent data fra tabell 07459, 

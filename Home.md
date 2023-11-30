@@ -1,41 +1,31 @@
 # Welcome to the lab_gpt wiki!
 
-[OpenAI Evals](https://github.com/openai/evals#openai-evals)
+This wiki page is meant to list all valuable resources relevant to OpenAI's GPTs.
 
-[OpenaAI cookbook](https://github.com/openai/openai-cookbook/tree/main/examples)
+### 📝 List of Wiki Pages
 
-### GPTs Description, Instruction and swagger.json
-- [GPTs Instructions for api v.0](https://github.com/PxTools/lab_gpt/wiki/Instructions-%E2%80%90-GPTs-for-api-v.0)
-- [GPTs Instructions for api v.2](https://github.com/PxTools/lab_gpt/wiki/Instructions-%E2%80%90-GPTs-for-api-v.2)
-- [GPTs Description](https://github.com/PxTools/lab_gpt/wiki/GPTs-%E2%80%90-Description)
-- [GPTs Swaggers for Actions / api](https://github.com/PxTools/lab_gpt/tree/main/OpenApi)
-- [GPTs Knowledge: Vocabulary for tables ](https://github.com/PxTools/lab_gpt/blob/TestKnowledge/Knowledge/tablesVocabulary.docx)
+1. [GPT Documentation](./gpt_docs.md) - Explains what a GPT is and important GPT concepts.
+2. [GPT Limitations](./gpt_limitations.md) - Explais known limitations of the current GPT version.
+3. [GPT Tests/Benchmarking](./gpt_tests.md) - Used for testing new GPT versions against requirements.
+4. [PxWebApi V0](./PxWebApi_V0.md) - API V0 documentation
+5. [PxWebApi V2](./PxWebApi_V2.md) - API V2 documentation
 
+### 🔗 Useful Links
 
+#### Tools
 
+- [Swagger validator](https://editor-next.swagger.io/) - Used for validating swagger files (used for GPT Actions)
 
+#### How to make good promts
 
-[Swagger validator](https://editor-next.swagger.io/)
+- [General prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+- [Best practice for prompt enegeneering with openai](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api)
+- [Medium article that explains how to prompt](https://medium.com/@leogbrt/mastering-prompt-engineering-with-openais-api-how-to-create-an-effective-prompt-b7aecf11b16f)
+- [OpenAI's Internal System Prompts](https://github.com/spdustin/ChatGPT-AutoExpert/blob/main/_system-prompts/gpts/README.md)
 
-[Swagger GUI for swedish test site, v2 api](https://pxapi2-master-cnmm.scb.se/swagger/index.html)
+- [OpenAI's Prompt Engineering Blog Post](https://platform.openai.com/docs/guides/prompt-engineering)
 
+#### OpenAI Repos
 
-### PxWebApi v2
-- [PxWebApi v2](https://github.com/PxTools/lab_gpt/wiki/PxWebApi-v2)
-
-
-### PxWebApi v0
-- [PxWebApi v0](https://github.com/PxTools/lab_gpt/wiki/PxWebApi-v0)
-
-### Testing
-- [Prompt testing av oppførsel](https://github.com/PxTools/lab_gpt/wiki/Prompt-testing-av-oppf%C3%B8rsel)
-
-### Demo 24/11
-https://ssbno-my.sharepoint.com/:v:/r/personal/jfi_ssb_no/Documents/Recordings/GPT%20plugin%20status%20_%20demo%20_%20kaffepause-20231124_133450-Opptak%20av%20m%C3%B8te.mp4?csf=1&web=1&e=fdiwyH&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
-
-
-
-
-
-
-
+- [OpenAI Evals](https://github.com/openai/evals#openai-evals)
+- [OpenaAI cookbook](https://github.com/openai/openai-cookbook/tree/main/examples)

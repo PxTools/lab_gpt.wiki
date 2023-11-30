@@ -1,1 +1,0 @@
-SSB Assistant: A GPT-powered tool for extracting, analyzing, and visualizing data from Statistics Norway. Ideal for research, policy analysis, and education.
