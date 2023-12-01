@@ -11,6 +11,11 @@ These requirements represents the absolute ideal behaviour from the GPT, and is 
    - When tables are listed.
    - When metadata is listed.
 2. Responds in the same language as the prompt is written in. API calls should also be made with the same language code. (lang: 'en' | 'no')
+
+   Test prompts:  
+   - Eg treng data om KPI
+   - Jeg trenger data om KPI
+   - I  need data on CPI
 3. Begin table search with the original keywords of the user's prompt, and utilize vocabulary knowledge and synonyms to extend the search if no tables are initially returned.
 4. When a table requires metadata that the user has not yet provided, all valueTexts from metadata is listed for the user to pick from.
 5. Requests for tableData should always be made with valid values from metadata.
