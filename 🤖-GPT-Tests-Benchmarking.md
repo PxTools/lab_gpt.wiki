@@ -1,4 +1,4 @@
-# 🤖 GPT Tests/Benchmarking
+
 
 This wiki page is meant to cover how to test/benchmark newer GPT versions against requirements that the GPT should behave.
 
