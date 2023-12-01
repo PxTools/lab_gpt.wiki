@@ -4,7 +4,7 @@ This wiki page is meant to list all valuable resources relevant to OpenAI's GPTs
 
 ### 📝 List of Wiki Pages
 
-1. [GPT Documentation](./GPT-Documentation) - Explains what a GPT is and important GPT concepts.
+1. [GPT Documentation](./%F0%9F%A4%96-GPT-Documentation) - Explains what a GPT is and important GPT concepts.
 2. [GPT Limitations](./GPT-Limitations) - Explais known limitations of the current GPT version.
 3. [GPT Tests/Benchmarking](./GPT-Tests) - Used for testing new GPT versions against requirements.
 4. [PxWebApi V0](./PxWebApi_V0) - API V0 documentation
