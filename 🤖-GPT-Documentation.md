@@ -1,5 +1,3 @@
-# 🤖 GPT Documentation
-
 This wiki page is meant to provide information about what a GPT is and the core concepts around GPTs.
 
 - [OpenAI's introduction of GPTs](https://openai.com/blog/introducing-gpts)
