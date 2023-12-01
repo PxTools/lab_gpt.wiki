@@ -1,4 +1,3 @@
-# Welcome to the lab_gpt wiki!
 
 This wiki page is meant to list all valuable resources relevant to OpenAI's GPTs.
 
