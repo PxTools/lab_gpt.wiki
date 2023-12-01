@@ -1,4 +1,3 @@
-# 🤖 GPT Limitations
 
 This wiki page is meant to list all known limitations the project has encountered.
 
